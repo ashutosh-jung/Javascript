@@ -1,0 +1,12 @@
+h1 {
+      color: blue;
+      background-color: rgb(0, 255, 13);
+      text-decoration: underline;
+    }
+    body {
+      background-color: rgb(255, 0, 170);
+    }
+    button {
+      color: aqua;
+      text-decoration: underline;
+    }
