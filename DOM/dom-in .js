@@ -19,4 +19,7 @@
 // //let allElements = document.querySelectorAll(".myClass");
 // //console.dir(allElements);
 
-console.dir(document.body.firstChild);
+//console.dir(document.body.firstChild);//
+let div = document.querySelector("div");
+console.log(div);
+let heading= document.querySelector("h1");
